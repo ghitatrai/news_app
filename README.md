@@ -1,17 +1,13 @@
-# news_app
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="716" height="1600" alt="11" src="https://github.com/user-attachments/assets/b93d7275-6ae2-4a13-895b-83eba86d5211" />
+<img width="716" height="1600" alt="10" src="https://github.com/user-attachments/assets/1cc87d81-21df-4caf-9ff6-65b52394ccd7" />
+<img width="716" height="1600" alt="9" src="https://github.com/user-attachments/assets/b0816b08-3bd1-45fb-a3a4-bc2de18c8b78" />
+<img width="720" height="1608" alt="8" src="https://github.com/user-attachments/assets/5ebc230d-a899-4f92-a358-f71029e1eec2" />
+<img width="720" height="1608" alt="7" src="https://github.com/user-attachments/assets/1517489e-073f-4928-89ad-0887979de042" />
+<img width="720" height="1608" alt="6" src="https://github.com/user-attachments/assets/5c1304bd-72dd-4a4f-ba95-37f901c78c65" />
+<img width="720" height="1608" alt="5" src="https://github.com/user-attachments/assets/396e2d57-54e2-4d7a-968e-7574112dcee3" />
+<img width="720" height="1608" alt="4" src="https://github.com/user-attachments/assets/150d18bf-86de-46c9-b526-8cd46081dcda" />
+<img width="716" height="1600" alt="3" src="https://github.com/user-attachments/assets/f03ec9bf-7bd9-48b6-9c6b-acc3fcd044a2" />
+<img width="720" height="1608" alt="2" src="https://github.com/user-attachments/assets/f3924e5f-a476-444e-97f6-fd9cbe300f17" />
+<img width="716" height="1600" alt="1" src="https://github.com/user-attachments/assets/a442dd9f-b877-42c6-8b4c-7064383f11bb" />
+<img width="720" height="1608" alt="13" src="https://github.com/user-attachments/assets/20e37b4b-8167-426b-ba43-0dfd342bad5e" />
+<img width="720" height="1608" alt="12" src="https://github.com/user-attachments/assets/66bcb383-ff3e-469e-b4c0-706b56bc68fb" />
